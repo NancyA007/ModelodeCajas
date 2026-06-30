@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+header {
+    background-color: #8fbc8f;
+    padding: 40px 20px;
+    text-align: center;
+}
+header h1 {
+    font-family: 'Merriweather', serif;
+    color: #2D3732;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header cite {
+    font-family: 'Open Sans', sans-serif;
+    color: #555E55;
+    font-size: 18px;
+    font-weight: 300;
+}
+p {
+    font-family: 'Nunito', sans-serif;
+    color: #666;
+    font-size: 20px;
+    margin: 20px;
+    margin-bottom: 5px;
+    text-indent: 50px;
+    text-align: justify;
+    text-align-last: center;
+    line-height: 1;
+}
+h2 {
+    margin-top: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    color: #4A554A;
+    text-align: center;
+}
+.presentacion {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.imagen-editorial {
+    float: right;        
+    width: 475px;
+    height: auto;
+    margin-top: 60px;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+.presentacion::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+p {
+    font-size: 20px;
+    margin: 20px;
+    margin-bottom: 5px;
+    text-indent: 50px;
+    text-align: justify;
+    text-align-last: center;
+    line-height: 1;
+}
+.valign-table {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+.valign-table tr {
+    height: 100px;
+}
+.valign-table td {
+    font-family: 'Nunito', sans-serif;
+    font-size: 18px;
+    border: 1px solid #cbe1dc;
+    padding: 15px;
+}
+.align-top {
+    vertical-align: top;
+    color: #1b5d52;
+}
+.align-middle {
+    vertical-align: middle;
+    color: #1b5d52;
+}
+.align-bottom {
+    vertical-align: bottom;
+    color: #1b5d52;
+}
+.Eventos table {
+    border-style: solid;
+    border-color: #a7b1af;
+    width: 85%;
+    margin: 20px auto;
+    font-family: 'Open Sans', sans-serif;
+}
+.Eventos th {
+    border-style: dotted;
+    border-color: #b2b6b5;
+    width: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    color: #1b5d52;
+    font-size: 19px;
+}
+.Eventos td {
+    border-style: dashed;
+    padding: 10px;
+    color: #555E55;
+}
