@@ -94,3 +94,51 @@ h2 {
     line-height: 1.5;
     text-align: justify;
 }
+.valign-table {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+.valign-table tr {
+    height: 100px;
+}
+.valign-table td {
+    font-family: 'Nunito', sans-serif;
+    font-size: 18px;
+    border: 1px solid #cbe1dc;
+    padding: 15px;
+}
+.align-top {
+    vertical-align: top;
+    color: #1b5d52;
+}
+.align-middle {
+    vertical-align: middle;
+    color: #1b5d52;
+}
+.align-bottom {
+    vertical-align: bottom;
+    color: #1b5d52;
+}
+.Eventos table {
+    border-style: solid;
+    border-color: #a7b1af;
+    width: 85%;
+    margin: 20px auto;
+    font-family: 'Open Sans', sans-serif;
+}
+.Eventos th {
+    border-style: dotted;
+    border-color: #b2b6b5;
+    width: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    color: #1b5d52;
+    font-size: 19px;
+}
+.Eventos td {
+    border-style: dashed;
+    padding: 10px;
+    color: #555E55;
+}
