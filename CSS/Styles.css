@@ -1,7 +1,8 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box; 
+    box-sizing: border-box;
+    background-color: #d0d1d0;
 }
 header {
     background-color: #8fbc8f;
@@ -9,21 +10,25 @@ header {
     text-align: center;
 }
 header h1 {
+    background-color: #8fbc8f;
     font-family: 'Merriweather', serif;
     color: #2D3732;
     font-size: 36px;
     margin-bottom: 10px;
+    letter-spacing: 5px;
+    word-spacing: 10px;
 }
 
 header cite {
+    background-color: #8fbc8f;
     font-family: 'Open Sans', sans-serif;
     color: #555E55;
     font-size: 18px;
     font-weight: 300;
 }
-p {
+.Presentacion p {
     font-family: 'Nunito', sans-serif;
-    color: #666;
+    color: #464e46;
     font-size: 20px;
     margin: 20px;
     margin-bottom: 5px;
@@ -31,6 +36,9 @@ p {
     text-align: justify;
     text-align-last: center;
     line-height: 1;
+}
+p strong em{
+    text-decoration: underline;
 }
 h2 {
     margin-top: 20px;
@@ -44,7 +52,6 @@ h2 {
     margin: 0 auto;
     padding: 20px;
 }
-
 .imagen-editorial {
     float: right;        
     width: 475px;
@@ -60,12 +67,30 @@ h2 {
     display: table;
     clear: both;
 }
-p {
+.imagen-categorias {
+    float: left;        
+    width: auto;
+    height: 550px;
+    margin-top: 50px;
+    margin-left: 25px;
+    margin-right: 50px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+.Categorias::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+.Categorias {
+    margin-right: 50px;
+    padding-right: 25px;
+}
+.Destacados li {
+    list-style-type: disclosure-closed;
+    color: #627764;
+    font-family: 'Lato', sans-serif;
     font-size: 20px;
-    margin: 20px;
-    margin-bottom: 5px;
-    text-indent: 50px;
+    line-height: 1.5;
     text-align: justify;
-    text-align-last: center;
-    line-height: 1;
 }
